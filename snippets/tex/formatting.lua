@@ -353,7 +353,8 @@ s({trig = "ps", name = "New proposition"},
     }
 ),
 
-s({trig = "cc", name = "New corollary"},
+-- renamed from cc to co to avoid conflicts with cc from math.lua \csc
+s({trig = "co", name = "New corollary"},
     {
 		c(1,
 		    {
@@ -391,7 +392,8 @@ s({trig = "ll", name = "New lemma"},
     }
 ),
 
-s({trig = "dd", name = "New definition"},
+-- renamed dd to df to not conflict with \cdots from math.tex
+s({trig = "def", name = "New definition"},
     {
 		c(1,
 		    {
@@ -429,7 +431,8 @@ s({trig = "re", name = "New remark"},
     }
 ),
 
-s({trig = "ex", name = "New exercise"},
+-- renamed from ex to not conflict with math.tex \exists
+s({trig = "exe", name = "New exercise"},
     {
 		c(1,
 		    {

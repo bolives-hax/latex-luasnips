@@ -25,7 +25,8 @@ s({trig = "ct", name = "Citation"},
     }
 ),
 
-s({trig = "cf", name = "Full citation"},
+-- replaced cf with cif wo avoid conflict with cfrac
+s({trig = "cif", name = "Full citation"},
     {
         c(1,
             {

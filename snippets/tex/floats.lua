@@ -39,13 +39,15 @@ s({trig = "bck", name = "Redefine \\\\ last column"},
     }
 ),
 
-s({trig = "lt", name = "Align text to left"},
+-- renamed lt to ltl to avoid conflict with \lnot
+s({trig = "ltl", name = "Align text to left"},
     {
         t("\\raggedleft")
     }
 ),
 
-s({trig = "cr", name = "Align text to center"},
+-- renamed cr to ctr to not conflict with cdots
+s({trig = "ctr", name = "Align text to center"},
     {
         t("\\centering")
     }

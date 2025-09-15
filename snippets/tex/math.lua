@@ -235,7 +235,8 @@ s({trig = "gap", name = "Multline gap"},
     }
 ),
 
-s({trig = "sp", name = "New split"},
+-- renamed from sp to spl to avoid conflicts with "Subscript product" prod
+s({trig = "spl", name = "New split"},
     {
 		t("\\begin{split}"),
 		t({"",""}), t("    "), d(1,get_visual),

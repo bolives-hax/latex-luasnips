@@ -49,7 +49,8 @@ s({trig = "nor", name = "Normalsize font"},
     }
 ),
 
-s({trig = "lar", name = "Large font size"},
+-- renamed from lar so no conflict with math.tex's \longleftarrow
+s({trig = "larg", name = "Large font size"},
     {
         c(1,
             {
@@ -102,7 +103,8 @@ s({trig = "rm", name = "Roman family"},
     }
 ),
 
-s({trig = "sf", name = "Sans serif family"},
+-- renamed from sf to sff to avoid conflicts with math.lua sf->setminus
+s({trig = "sff", name = "Sans serif family"},
     {
         c(1,
             {
