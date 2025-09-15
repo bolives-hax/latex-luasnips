@@ -66,7 +66,8 @@ s({trig = "hn", name = "Horizontal line"},
     }
 ),
 
-s({trig = "br", name = "Tabular row break"},
+-- hide so luasnip doesn't autotrigger in mathmode
+s({trig = "br", name = "Tabular row break", hidden = true},
     {
         t("\\\\"),
 		t({"",""}), i(1)
@@ -74,8 +75,8 @@ s({trig = "br", name = "Tabular row break"},
 ),
 
 -- Tabular environment preamble options
-
-s({trig = "pc", name = "Top column"},
+-- renamed from pc to avoid conflict with \prec
+s({trig = "topc", name = "Top column"},
     {
         t("p{"), i(1,"width"), t("}")
     }
@@ -87,7 +88,8 @@ s({trig = "cop", name = "num copies of opts"},
     }
 ),
 
-s({trig = "mc", name = "Vertically centered column"},
+-- renamed from mc to avoid conflict with \mathcal
+s({trig = "mcc", name = "Vertically centered column"},
     {
         t("m{"), i(1,"width"), t("}")
     }

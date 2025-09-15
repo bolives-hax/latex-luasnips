@@ -173,7 +173,8 @@ s({trig = "prt", name = "Part"},
     }
 ),
 
-s({trig = "pr", name = "Paragraph"},
+-- renamed from pr to pa to avoid conflict with \prime
+s({trig = "pa", name = "Paragraph"},
     {
         c(1,
             {
@@ -511,7 +512,8 @@ s({trig = "rch", name = "Reference chapter"},
     }
 ),
 
-s({trig = "rpa", name = "Reference paragraph"},
+-- renamed rpa to rpar to avoid conflict with math \Re
+s({trig = "rpar", name = "Reference paragraph"},
     {
 		c(1,
 		    {

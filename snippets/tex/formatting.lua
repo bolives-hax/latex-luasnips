@@ -88,7 +88,8 @@ s({trig = "npg", name = "New page"},
     }
 ),
 
-s({trig = "pp", name = "Paragraph break"},
+-- renamed from pp to pgb to avoid conflict with math.tex \prod
+s({trig = "pgb", name = "Paragraph break"},
     {
         t({"",""}),	t("\\bigskip"),	t({"",""}),	t({"",""})
     }
@@ -287,7 +288,8 @@ s({trig = "ena", name = "Lowercase latin enumerated list"},
     }
 ),
 
-s({trig = "tm", name = "New item"},
+-- renamed tm itm to avoid conflict with math \times
+s({trig = "itm", name = "New item"},
     {
 		t({"",""}),
         t("\\item "), i(1)
@@ -373,7 +375,8 @@ s({trig = "co", name = "New corollary"},
     }
 ),
 
-s({trig = "ll", name = "New lemma"},
+	-- renamed from ll to avoid conflict with \lell
+s({trig = "llm", name = "New lemma"},
     {
 		c(1,
 		    {
@@ -412,7 +415,8 @@ s({trig = "def", name = "New definition"},
     }
 ),
 
-s({trig = "re", name = "New remark"},
+-- renamed re to rem to avoid conflict with math \sim
+s({trig = "rem", name = "New remark"},
     {
 		c(1,
 		    {
