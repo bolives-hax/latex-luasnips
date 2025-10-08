@@ -319,6 +319,24 @@ s({trig = "br", name = "Display line break", snippetType = "autosnippet"},
     {condition = in_mathzone}
 ),
 
+-- alternative to mm's $<expr>$
+-- \[
+--	<expr>
+-- \]
+s({trig = "sb", name = "Square brackets", snippetType = "autosnippet"},
+    {
+		f(function(_,snip) return snip.captures[1] end),
+        --t({"",""}),
+	t("\\["),
+        t({"",""}),
+		t("    "), d(1,get_visual),
+	t({"",""}),
+	t("\\]")
+    }
+    -- {condition = in_mathzone}
+),
+
+
 s({trig = "itr", name = "Short text between lines", snippetType = "autosnippet"},
     {
 		f(function(_,snip) return snip.captures[1] end),
@@ -457,12 +475,13 @@ s({trig = "¨", name = "Superscript", snippetType = "autosnippet", wordTrig = fa
     {condition = in_mathzone}
 ),
 
-s({trig = "¨", name = "Superscript", snippetType = "autosnippet", wordTrig = false},
-    {
-        t("^{"), d(1,get_visual), t("}")
-    },
-    {condition = in_mathzone}
-),
+--duplicate to above??!
+--s({trig = "¨", name = "Superscript", snippetType = "autosnippet", wordTrig = false},
+--    {
+--        t("^{"), d(1,get_visual), t("}")
+--    },
+--    {condition = in_mathzone}
+--),
 
 s({trig = "st", name = "Stacking", snippetType = "autosnippet"},
     {
